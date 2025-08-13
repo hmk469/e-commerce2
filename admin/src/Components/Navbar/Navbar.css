@@ -1,0 +1,92 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-shadow: 0 1px 3px -2px #000;
+    margin-bottom: 1px;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.nav-logo-admin {
+    color: #5c5c5c;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 5px;
+    padding: 5px 10px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+}
+
+.nav-profile {
+    /* --- FIX: Added height to maintain aspect ratio --- */
+    width: 75px;
+    
+    /* This was the missing property */
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* --- Media Queries for Responsiveness --- */
+
+@media(max-width: 800px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .nav-logo img {
+        width: 150px;
+        /* Assuming there's a logo image */
+    }
+
+    .nav-logo p {
+        font-size: 20px;
+    }
+
+    .nav-logo-admin {
+        /* Hide 'Admin Panel' text on smaller screens to save space */
+        display: none;
+    }
+
+    .nav-profile {
+        /* Ensure both width and height are updated for responsive */
+        width: 60px;
+       
+    }
+}
+
+@media(max-width: 500px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-logo p {
+        /* On very small screens, you might want to hide the text too */
+        display: none;
+    }
+
+    .nav-profile {
+        width: 60px;
+       
+    }
+}
